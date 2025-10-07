@@ -1,0 +1,93 @@
+/* Import a better font */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap');
+
+* {
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column; /* Stack header and drum kit vertically */
+  justify-content: flex-start; /* Align items to the top */
+  align-items: center;
+
+  /* Gradient background */
+  background: linear-gradient(
+    180deg,
+    #8b806f,
+    #e8decc,
+    #8b806f,
+    #b3ae9a,
+    #8d8c88
+  );
+}
+
+/* Header styling */
+header {
+  width: 100%;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 3rem;
+    letter-spacing: 2px;
+    color: #3e2723;
+    text-shadow: 2px 2px 8px #e8decc, 0 2px 0 #fff;
+}
+
+.drum-kit {
+  position: relative;
+  width: 800px;
+  height: 600px;
+
+  /* Drum kit image */
+  background: url("Chuchu.png") no-repeat center;
+  background-size: contain;
+}
+
+/* Transparent button overlays */
+.drum-btn {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.2);
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+  transition: 0.1s;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.drum-btn.active {
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(1.1);
+}
+
+/* Drum button positions for a typical drum kit image */
+#hihat { top: 283px; left: 88px; }    /* Hi-hat (far left) */
+#tom1  { top: 219px;  left: 296px; }   /* High tom (left) */
+#tom2  { top: 219px;  right: 236px; }  /* High tom (right) */
+#tom3  { bottom: 165px; right: 137px; }   /* Mid tom (left) */
+#crash  { top: 150px; left: 175px; }  /* Mid tom (right) */
+#ride { top: 120px; right: 140px; }/* Kick (right) */
+#snare { top: 359px; left: 228px; }   /* Snare (center) */
+#bass { bottom: 155px; left: 387px; } /* Kick (left) */
+
+.key-label {
+  font-size: 0.9em;
+  color: #e8decc;
+  background: #fff3;
+  border-radius: 4px;
+  padding: 2px 6px;
+  display: inline-block;
+  margin-top: 2px;
+}
